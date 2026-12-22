@@ -1,0 +1,6 @@
+{
+  "name": "SHERU BHAI – THE DON",
+  "description": "A vibrant 3D open-world Indian action-comedy adventure game featuring Sheru Bhai, Hindi voice acting, funny dialogues, vehicle driving, and 10 missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
